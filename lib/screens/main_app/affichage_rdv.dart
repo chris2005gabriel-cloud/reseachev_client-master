@@ -222,7 +222,7 @@ class _AffichageRdvState extends State<AffichageRdv> {
               const SizedBox(width: 8),
               ChoiceChip(
                 label: const Text('Passés'),
-                selected: _filtreRdv == 3,
+                selected: _filtreRdv == 9,
                 onSelected: (selected) => setState(() => _filtreRdv = 3),
               ),
             ],
